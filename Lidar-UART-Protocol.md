@@ -11,6 +11,7 @@ Single data packet consists of parts:
 * Status: [LSB + MSB] - (16-bit value) - 2 bytes.
 * Duration of the last turn: [LSB + MSB] - (16-bit value is ms) - 2 bytes.
 * Distance data: [(LSB + MSB)*360] - (360 x 16-bit values) - 720 bytes.
+
 Total number of bytes in packet - 728.
 
 Every "distance data value" is a 16-bit unsigned value, corresponding to a certain rotation angle.
