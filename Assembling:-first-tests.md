@@ -1,0 +1,1 @@
+After "Main PCB" is assembled we need to test working of the MCU.
