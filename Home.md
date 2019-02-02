@@ -12,7 +12,8 @@ Welcome to the OpenSimpleLidar wiki!
 * g)	Electronic components
    * i)	Linear Image Sensor - TSL1401CL
    * ii) MCU – STM32F030
-   * iii) Several small SMD’s
+   * iii) TPS76333
+   * iv) Several small SMD’s
 2)	Plastic PCB holder (3D printed)
 3)	Encoder disk
 4)	Slip ring
