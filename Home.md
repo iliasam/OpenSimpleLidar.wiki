@@ -26,6 +26,6 @@ Welcome to the OpenSimpleLidar wiki!
 6)	Rubber belt
 7)	Screwed spacer sleeves
 
-You can see additional information in "TotalBOM" file.
+**You can see additional information in "TotalBOM" file.**
 
 I will add some information about OpenSimpleLidar here.
