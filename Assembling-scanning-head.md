@@ -7,7 +7,7 @@ PCB holder is a 3D printed plastic part. It's model is stored here: https://gith
   
 Photo of the "PCB holder" with the "Encoder disk":  
 ![](https://github.com/iliasam/OpenSimpleLidar/blob/master/Misc/Pictures/pcb_holder_and_encoder.jpg)  
-You need to drill two holes at the "PCB holder" for the slip ring and pass wires from the slip ring through that holes:  
+You need to drill two holes at the "PCB holder" for the slip ring wires and pass them through that holes:  
 ![](https://github.com/iliasam/OpenSimpleLidar/blob/master/Misc/Pictures/installing_slip_ring.jpg)  
 Photo of the "PCB holder" with the slip ring installed:  
 ![](https://github.com/iliasam/OpenSimpleLidar/blob/master/Misc/Pictures/pcb_holder1.jpg)  
