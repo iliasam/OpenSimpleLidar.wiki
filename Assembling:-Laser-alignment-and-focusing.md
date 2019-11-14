@@ -17,4 +17,9 @@ Asis X is representing pixels of the image sensor and Y is ADC signal.
 
 9. If there is a peak appearing at the chart when moving holder in the "bad" direction, that means that the surface marked "A" of the laser holder is badly produced. You need to disconnect laser holder from the PCB and refine it with a needle file. Don't make a mistake with direction! Try to make step 8.
 10. When you get a stable peak at the chart, you can do lens focusing. Turn the lens at the lens holder to get the maximum amplitude of the peak. Fasten it with a screw (there must be a special hole at the lens holder).
+  
+When you are making alignment process, it is important to keep peak near the right side of the plot (100-110 pixels) then the object is far enough. Also you need to check:  
+* That peak is moving left when you decreasing the distance
+* Peak it still present at min distance
+* "Peak Float Max Pos" is calculated at the all range of the distances
 
