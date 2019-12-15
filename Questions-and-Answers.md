@@ -21,3 +21,6 @@ Yes, it is possible, but the scanning speed will be very low. That's because of 
 
 ## 6. This device if not using ToF method to measure distance, is it really true Lidar?
 LIDAR is an acronym of "light detection and ranging". So the method of the distance measurement can be any kind.
+
+## 7. Neato and RPLIDAR Lidars has the same design but their resolution is better than resolution of this Lidar. Why?
+That is because they are using PANAVISION DLIS-2K sensor. It has > 2000 pixels, but it is very hard to order it.
