@@ -12,5 +12,5 @@ Photo of assembled board ("MainPCB_v1.0" version):
 You should pay special attention to installing TSL1401 at the PCB. It must be carefully aligned in reference to special triangular marks at the PCB. Also don't forget about right orientation of the sensor:  
 ![](https://github.com/iliasam/OpenSimpleLidar/blob/master/Misc/Pictures/installing_sensor.jpg)  
   
-You can test working of the MCU before installing the TSL1401 using this instruction: [Link](https://github.com/iliasam/OpenSimpleLidar/wiki/Assembling-"Main-PCB":-First-tests)  
+You can test working of the MCU before installing the TSL1401 using this instruction: [Link](https://github.com/iliasam/OpenSimpleLidar/wiki/Assembling-"Main-PCB":-Programmng-and-first-tests)  
 You can test working of the sensor using instruction: [Link](https://github.com/iliasam/OpenSimpleLidar/wiki/Assembling:-Laser-alignment-and-focusing)
