@@ -6,7 +6,9 @@ After "Main PCB" is assembled we need to test working of the MCU.
 5. Ensure that LED is blinking at power-up.
   
 Firmware is loaded to the MCU using any SWD programmer that is supporting STM32.  
-You can use, for example, original ST-Link, any kind of STM32FXXX-Discovery board - they have integrated ST-Link programmer, or cheap Chinese ST-Link clone.
+You can use, for example, original ST-Link, any kind of STM32FXXX-Discovery board - they have integrated ST-Link programmer, or cheap Chinese ST-Link clone.  
+"[ST-Link Utility](https://www.st.com/en/development-tools/stsw-link004.html)" could be used for flashing HEX file.
+Needed HEX file is placed here:  [LINK](https://github.com/iliasam/OpenSimpleLidar/tree/master/Firmware/test_encoder_blinking/EWARM/Output/Exe)  
 J1 pinout: Sleeve - ground, Ring - SWCLK, Tip - SWDIO.  
 J2 pinout is written at the board in silk layer.  
 
