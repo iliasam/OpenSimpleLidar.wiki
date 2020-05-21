@@ -26,8 +26,8 @@ LIDAR is an acronym of "light detection and ranging". So the method of the dista
 That is because they are using PANAVISION DLIS-2K sensor. It has > 2000 pixels, but it is very hard to order it.
 
 ## 8. What factor is limiting maximum distance?  
-Increasing distance is strongly decreasing received signal level and resolution. Also it is limited by angle between laser beam and lens optical axis, but in my case this limit is no reached.  
+Increasing distance is strongly decreasing received signal level and resolution. Also it is limited by angle between laser beam and lens optical axis, but in my case this limit is not reached.  
   
 ## 9. Is it possible to increase resolution?  
-Resolution could be changed by changing LIDARs geometry. Increasing "base distance" - distance between laser and lens would increase resolution anyway. Increasing angle between laser beam and lens optical axis could increase resolution, but maximum distance would be limited.  
+Resolution could be changed by changing LIDAR geometry. Increasing "base distance" - distance between laser and lens would increase resolution in any case. Increasing angle between laser beam and lens optical axis could increase resolution, but maximum distance would be limited.  
 There is a possibility that resolution could be increased by adding signal amplifier after image sensor.  
