@@ -9,7 +9,7 @@ See link for a HEX file: [LINK](https://github.com/iliasam/OpenSimpleLidar/tree/
 See link for a HEX file: [LINK](https://github.com/iliasam/OpenSimpleLidar/tree/master/Firmware/test1_capture_image/EWARM/Output/Exe)  
 * "lidar4_main_code" - Main LIDAR firmware.  
 See link for a HEX file: [LINK](https://github.com/iliasam/OpenSimpleLidar/tree/master/Firmware/lidar4_main_code/EWARM/Output/Exe)  
-
+  
 ## PC Software
 There are two different utilities for Lidar Testing.
 See more information here: https://github.com/iliasam/OpenSimpleLidar/tree/master/PC_utility  
@@ -18,12 +18,12 @@ https://github.com/iliasam/OpenSimpleLidar/blob/master/PC_utility/LidarRawDataCa
 and here:  
 https://github.com/iliasam/OpenSimpleLidar/tree/master/PC_utility/LidarScanningTest/LidarScanningTest1/bin/Debug
 don't forget to download "config.ini" file.  
-
+  
 ### ROS
 You will need [ROS](https://en.wikipedia.org/wiki/Robot_Operating_System) to control robot movement and to build a map.  
 There is a special ROS driver (_node_) which is used for converting Lidar UART data to ROS messages.  
 You can find this source files of this driver here: https://github.com/iliasam/OpenSimpleLidar/tree/master/ROS/roomba_lidar  
 You will have to build this driver by "make" command before using it.  
-You will need to run ROS launch file to start this driver: https://github.com/iliasam/OpenSimpleLidar/blob/master/ROS/lidar_num4.launch
+You will need to run ROS launch file to start this driver: https://github.com/iliasam/OpenSimpleLidar/blob/master/ROS/lidar_num4.launch  
 You must change port settings at this file, also you must change "a_coef" and "b_coef" values. This parameters are calculated during lidar calibration.
 
