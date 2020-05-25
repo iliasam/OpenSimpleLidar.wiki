@@ -21,7 +21,7 @@ don't forget to download "config.ini" file.
 
 ### ROS
 You will need [ROS](https://en.wikipedia.org/wiki/Robot_Operating_System) to control robot movement and to build a map.  
-The is a special ROS driver (_node_) which is used for converting Lidar UART data to ROS messages.  
+There is a special ROS driver (_node_) which is used for converting Lidar UART data to ROS messages.  
 You can find this source files of this driver here: https://github.com/iliasam/OpenSimpleLidar/tree/master/ROS/roomba_lidar  
 You will have to build this driver by "make" command before using it.  
 You will need to run ROS launch file to start this driver: https://github.com/iliasam/OpenSimpleLidar/blob/master/ROS/lidar_num4.launch
