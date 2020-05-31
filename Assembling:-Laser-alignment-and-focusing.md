@@ -21,5 +21,12 @@ Asis X is representing pixels of the image sensor and Y is ADC signal.
 When you are making alignment process, it is important to keep peak near the right side of the plot (100-110 pixels) then the object is far enough. Also you need to check:  
 * That peak is moving left when you decreasing the distance
 * Peak it still present at min distance
-* "Peak Float Max Pos" is calculated at the all range of the distances
+* "Peak Float Max Pos" value is calculated at the all range of the distances
+
+You can check that laser is working using phone camera. Laser beam could be seen at a certain position of camera.
+See video: https://yadi.sk/i/UbTX5m8ad9eUsA  
+You can try use "test2_capture_image" to increase laser power (it could be dangerous for your eyes!)  
+You can see laser beam at the paper with that firmware:  
+<img src="https://github.com/iliasam/OpenSimpleLidar/blob/master/Misc/test_laser_on.jpg" width="600">  
+
 
