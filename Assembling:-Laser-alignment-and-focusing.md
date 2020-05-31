@@ -10,7 +10,7 @@ Here we need to do two steps - make laser alignment and lens focusing.
 ![](https://github.com/iliasam/OpenSimpleLidar/blob/master/Misc/Laser_alignment.png)  
 I'm calling one of the directions "good", because that movement cold be achieved by tighten the alignment screw.
 Another direction - "bad", because that movement cold be achieved by untwisting the alignment screw and untwisting is limited.
-8. If you can see that a peak appearing at the chart when moving holder in the "good" direction, just place a suitable screw to the hole at the laser holder to hold it in that position. Turn it to get maximum amplitude of the peak.  
+8. If you can see that a peak is appearing at the chart when moving holder in the "good" direction, just place a suitable screw to the hole at the laser holder to hold it in that position. Turn it to get maximum amplitude of the peak.  
 Example of the peak image at the chart:  
 ![](https://github.com/iliasam/OpenSimpleLidar/blob/master/PC_utility/LidarRawDataCapture.png)  
 Asis X is representing pixels of the image sensor and Y is ADC signal.
