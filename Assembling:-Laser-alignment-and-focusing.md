@@ -1,6 +1,6 @@
 Here we need to do two steps - make laser alignment and lens focusing.
 ## Laser alignment
-1. Connect "GND" and "DATA" lines of the "Motor PCB" to the USB-UART converter. Connect it to the PC.
+1. Connect "GND" and "DATA" lines of the "Motor PCB" to the USB-UART converter (connect "DATA" to its RX line). Connect converter to the PC.
 2. Disconnect motor from the scanning head - rotation is not needed.
 3. Connect external power lines to the Lidar.
 4. Load "test1_capture_image" firmware to the MCU.
