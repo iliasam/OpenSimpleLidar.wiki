@@ -2,11 +2,14 @@ There are two types of software: Firmware and "PC Software".
 ## Firmware
 Firmware is a MCU program. It is build from source code; after compilation you will get single "*.HEX" file, which could be loaded to the MCU by programmer.
   
-There are three different firmware files for different tasks.
+There are four different firmware files for different tasks.
 * "test_encoder_blinking" - Testing code - link LED several times after power up, and then blinking LED when encoder event occurs.  
 See link for a HEX file: [LINK](https://github.com/iliasam/OpenSimpleLidar/tree/master/Firmware/test_encoder_blinking/EWARM/Output/Exe)  
 * "test1_capture_image" - Testing code - capture image from linear image sensor and send it to PC.  
+Laser is off most of the time.  
 See link for a HEX file: [LINK](https://github.com/iliasam/OpenSimpleLidar/tree/master/Firmware/test1_capture_image/EWARM/Output/Exe)  
+* "test2_capture_image" - Testing code - the same as "test1_capture_image" but laser is ON most of the time. This is MORE dangerous for eyes than is "test1_capture_image"!  Could be used if you want to see IR laser beam by a phone camera.  
+See link for a HEX file: [LINK](https://github.com/iliasam/OpenSimpleLidar/blob/master/Firmware/test2_capture_image/Firmware.hex)  
 * "lidar4_main_code" - Main LIDAR firmware.  
 See link for a HEX file: [LINK](https://github.com/iliasam/OpenSimpleLidar/tree/master/Firmware/lidar4_main_code/EWARM/Output/Exe)  
   
