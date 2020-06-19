@@ -1,6 +1,8 @@
-There are two types of software: Firmware and "PC Software".
+There are two types of software: Firmware and "PC Software".  
+You can find both them here: https://github.com/iliasam/OpenSimpleLidar/releases  
+  
 ## Firmware
-Firmware is a MCU program. It is build from source code; after compilation you will get single "*.HEX" file, which could be loaded to the MCU by programmer.
+Firmware is MCU program. It is build from source code; after compilation you will get single "*.HEX" file, which could be loaded to the MCU by programmer.
   
 There are four different firmware files for different tasks.
 * "test_encoder_blinking" - Testing code - link LED several times after power up, and then blinking LED when encoder event occurs.  
@@ -9,18 +11,12 @@ See link for a HEX file: [LINK](https://github.com/iliasam/OpenSimpleLidar/tree/
 Laser is off most of the time.  
 See link for a HEX file: [LINK](https://github.com/iliasam/OpenSimpleLidar/tree/master/Firmware/test1_capture_image/EWARM/Output/Exe)  
 * "test2_capture_image" - Testing code - the same as "test1_capture_image" but laser is ON most of the time. This is MORE dangerous for eyes than is "test1_capture_image"!  Could be used if you want to see IR laser beam by a phone camera.  
-See link for a HEX file: [LINK](https://github.com/iliasam/OpenSimpleLidar/blob/master/Firmware/test2_capture_image/Firmware.hex)  
 * "lidar4_main_code" - Main LIDAR firmware.  
 See link for a HEX file: [LINK](https://github.com/iliasam/OpenSimpleLidar/tree/master/Firmware/lidar4_main_code/EWARM/Output/Exe)  
   
 ## PC Software
-There are two different utilities for Lidar Testing.
+There are two different utilities for Lidar Testing.  
 See more information here: https://github.com/iliasam/OpenSimpleLidar/tree/master/PC_utility  
-You can download assembled (*.exe) utilities here: 
-https://github.com/iliasam/OpenSimpleLidar/blob/master/PC_utility/LidarRawDataCapture.exe  
-and here:  
-https://github.com/iliasam/OpenSimpleLidar/tree/master/PC_utility/LidarScanningTest/LidarScanningTest1/bin/Debug
-don't forget to download "config.ini" file.  
   
 ### ROS
 You will need [ROS](https://en.wikipedia.org/wiki/Robot_Operating_System) to control robot movement and to build a map.  
