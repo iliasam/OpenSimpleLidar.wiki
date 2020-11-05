@@ -2,7 +2,7 @@
 Yes, it is possible to use rotating mirror to scan the space. But most of all triangulation lidars have a big distance between laser and lens, so the mirror must be big (in case of 360deg scanning):
 ![](https://github.com/iliasam/DIY_laser_lidar/blob/master/wiki_images/mirror_image.png)
 
-## 2. There are a lot of cheap CCD sensors from scanners or barcode readers. Can we use some of them?
+## 2. There are a lot of cheap linear CCD sensors from scanners or barcode readers. Can we use some of them?
 No. All that sensors are big (so the big lens needed), low sensitive. Also, CCD sensors are difficult to control - they need high voltages and two-phase clock signal.
 ### 2.1 What is "big" sensor?
 This is the sensor, whose length is bigger than image produced by lens. Most of the M12 lens are designed for usage with 1/3" and 1/4" sensors, so the image diameter is less than 10 mm. Also, big sensor can not be installed inside usual M12 lens holder.
