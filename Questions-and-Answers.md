@@ -19,7 +19,7 @@ Yes, it is possible, but the scanning speed will be very low. That's because of 
 * Also, the dataflow from matrix will be very big, so it would be need FPGA to process data.
 * Also, brightness of "line" laser is less then brightness "dot" laser.
 
-## 6. This device if not using ToF method to measure distance, is it really true Lidar?
+## 6. This device is not using ToF method to measure distance, is it really true Lidar?
 LIDAR is an acronym of "light detection and ranging". So the method of the distance measurement can be any kind.
 
 ## 7. Neato and RPLIDAR Lidars has the same design but their resolution is better than resolution of this Lidar. Why?
@@ -29,5 +29,5 @@ That is because they are using PANAVISION DLIS-2K sensor. It has > 2000 pixels, 
 Increasing distance is strongly decreasing received signal level and resolution. Also it is limited by angle between laser beam and lens optical axis, but in my case this limit is not reached.  
   
 ## 9. Is it possible to increase resolution?  
-Resolution could be changed by changing LIDAR geometry. Increasing "base distance" - distance between laser and lens would increase resolution in any case. Increasing angle between laser beam and lens optical axis could increase resolution, but maximum distance would be limited.  
+Resolution can be changed by changing LIDAR geometry. Increasing "base distance" - distance between laser and lens would increase resolution in any case. Increasing angle between laser beam and lens optical axis could increase resolution, but maximum distance would be limited.  
 There is a possibility that resolution could be increased by adding signal amplifier after image sensor.  
