@@ -24,7 +24,6 @@ When you are making alignment process, it is important to keep peak near the rig
 * "Peak Float Max Pos" value is calculated at the all range of the distances
 
 You can check that laser is working using phone camera. Laser beam could be seen at a certain position of camera.
-See video: https://yadi.sk/i/UbTX5m8ad9eUsA  
   
 You can try use "test2_capture_image" to increase laser power (it could be dangerous for your eyes!)  
 You can see laser spot at the paper with that firmware:  
